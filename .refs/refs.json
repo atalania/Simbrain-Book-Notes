@@ -3,12 +3,12 @@
   "r001": {
    "kind": "L",
    "file": "Transformers.tex",
-   "start": 182,
+   "start": 484,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "edited",
    "fp_start": [
-    "reasonably sized context.}",
+    "reasonably sized context \\cite{liu2024lost}.}",
     "% Some have said that LLMs have anterograde amnesia. See Karpathye.",
     "% Also working memory, and framing effects, and how the"
    ],
@@ -20,17 +20,17 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "% Some have said that LLMs have anterograde amnesia. See Karpathye."
    },
-   "score": 1.0
+   "score": 0.976
   },
   "r002": {
    "kind": "§",
    "file": "Transformers.tex",
-   "start": 182,
+   "start": 484,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "edited",
    "fp_start": [
-    "reasonably sized context.}",
+    "reasonably sized context \\cite{liu2024lost}.}",
     "% Some have said that LLMs have anterograde amnesia. See Karpathye.",
     "% Also working memory, and framing effects, and how the"
    ],
@@ -42,19 +42,19 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "% Some have said that LLMs have anterograde amnesia. See Karpathye."
    },
-   "score": 1.0
+   "score": 0.976
   },
   "r003": {
    "kind": "L",
    "file": "Transformers.tex",
-   "start": 189,
+   "start": 152,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "edited",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "review",
    "fp_start": [
-    "In-context learning is a capability of neural networks that, as of the mid-2020s, had only begun to",
-    "be explored, especially as it relates to cognitive science.\\footnote{An old critique of neural networks, going back to the 1980s, was that while humans can learn things in a single trial, neural networks could not \\cite{schneider1988structure}. Decades later, transformers have shown that neural networks \\emph{can} learn things in a single trial, albeit in networks that are in many ways different from the human brain. As of the mid-2020s it was not known how psychologically or neurally realistic these forms of learning are in LLMs.} Having said that,",
-    "traditional parameter-based learning is still the basis of much of the power of"
+    "Changes in this area are rapid, and the relevance of these areas to cognitive",
+    "science only began to be studied in the early 2020s, so frequent updates to these chapters are expected.",
+    ""
    ],
    "fp_end": null,
    "orig": {
@@ -64,19 +64,19 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "be explored, especially as it relates to cognitive science.\\footnote{An old critique of neural networks, going back to the 1980s, was that while humans can learn things in a single trial, neural networks could not \\cite{schneider1988structure}. Decades later, transformers have shown that neural networks \\emph{can} learn things in a single trial, albeit in networks that are in many ways different from the human brain. It is not currently known how psychologically or neurally realistic these forms of learning are in LLMs.} Having said that,"
    },
-   "score": 0.949
+   "score": 0.148
   },
   "r004": {
    "kind": "§",
    "file": "Transformers.tex",
-   "start": 189,
+   "start": 152,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "edited",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "review",
    "fp_start": [
-    "In-context learning is a capability of neural networks that, as of the mid-2020s, had only begun to",
-    "be explored, especially as it relates to cognitive science.\\footnote{An old critique of neural networks, going back to the 1980s, was that while humans can learn things in a single trial, neural networks could not \\cite{schneider1988structure}. Decades later, transformers have shown that neural networks \\emph{can} learn things in a single trial, albeit in networks that are in many ways different from the human brain. As of the mid-2020s it was not known how psychologically or neurally realistic these forms of learning are in LLMs.} Having said that,",
-    "traditional parameter-based learning is still the basis of much of the power of"
+    "Changes in this area are rapid, and the relevance of these areas to cognitive",
+    "science only began to be studied in the early 2020s, so frequent updates to these chapters are expected.",
+    ""
    ],
    "fp_end": null,
    "orig": {
@@ -86,14 +86,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "be explored, especially as it relates to cognitive science.\\footnote{An old critique of neural networks, going back to the 1980s, was that while humans can learn things in a single trial, neural networks could not \\cite{schneider1988structure}. Decades later, transformers have shown that neural networks \\emph{can} learn things in a single trial, albeit in networks that are in many ways different from the human brain. It is not currently known how psychologically or neurally realistic these forms of learning are in LLMs.} Having said that,"
    },
-   "score": 0.949
+   "score": 0.148
   },
   "r005": {
    "kind": "L",
    "file": "Transformers.tex",
-   "start": 247,
+   "start": 212,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "look over each picture. Next-token prediction gets around this problem of needing labeled target data, because the",
@@ -113,9 +113,9 @@
   "r006": {
    "kind": "§",
    "file": "Transformers.tex",
-   "start": 247,
+   "start": 212,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "look over each picture. Next-token prediction gets around this problem of needing labeled target data, because the",
@@ -137,7 +137,7 @@
    "file": "LLMsCogSci.tex",
    "start": 6,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -159,7 +159,7 @@
    "file": "LLMsCogSci.tex",
    "start": 6,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -181,7 +181,7 @@
    "file": "LLMsCogSci.tex",
    "start": 446,
    "end": 453,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "In June 2025 a group at Apple published a paper whose title begins with ``The",
@@ -200,14 +200,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "Illusion of Thinking'' \\cite{shojaee2025illusion}, which claims that large"
    },
-   "score": 0.991
+   "score": 1.0
   },
   "r010": {
    "kind": "§",
    "file": "LLMsCogSci.tex",
    "start": 446,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "In June 2025 a group at Apple published a paper whose title begins with ``The",
@@ -222,7 +222,7 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "Illusion of Thinking'' \\cite{shojaee2025illusion}, which claims that large"
    },
-   "score": 0.991
+   "score": 1.0
   },
   "r011": {
    "kind": "L",
@@ -253,13 +253,13 @@
   "r012": {
    "kind": "§",
    "file": "Transformers.tex",
-   "start": 367,
+   "start": 328,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
-    "\\subsection{The Recursive Trick}",
+    "\\section{The Recursive Trick}\\label{recursiveTrick}",
     ""
    ],
    "fp_end": null,
@@ -270,14 +270,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Neuroscience}"
    },
-   "score": 0.62
+   "score": 0.714
   },
   "r013": {
    "kind": "L",
    "file": "LLMsCogSci.tex",
    "start": 785,
    "end": 792,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "can talk pretty well based on far less data than a trained LLM is exposed to.",
@@ -296,14 +296,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "The fact that humans can learn language based on limited input data is"
    },
-   "score": 0.962
+   "score": 1.0
   },
   "r014": {
    "kind": "§",
    "file": "LLMsCogSci.tex",
    "start": 785,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "can talk pretty well based on far less data than a trained LLM is exposed to.",
@@ -373,7 +373,7 @@
    "file": "LLMsInPractice.tex",
    "start": 71,
    "end": 75,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "% These topics are discussed further in the chapter on value alignment \\extref{ch_ai_alignment}.",
@@ -399,7 +399,7 @@
    "file": "LLMsInPractice.tex",
    "start": 71,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "% These topics are discussed further in the chapter on value alignment \\extref{ch_ai_alignment}.",
@@ -421,7 +421,7 @@
    "file": "LLMsInPractice.tex",
    "start": 139,
    "end": 147,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -447,7 +447,7 @@
    "file": "LLMsInPractice.tex",
    "start": 139,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -469,7 +469,7 @@
    "file": "LLMsCogSci.tex",
    "start": 6,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -491,7 +491,7 @@
    "file": "AI_Alignment.tex",
    "start": 9,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -513,7 +513,7 @@
    "file": "AI_Alignment.tex",
    "start": 9,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -535,8 +535,8 @@
    "file": "AI_Alignment.tex",
    "start": 22,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "edited",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "exact",
    "fp_start": [
     "",
     "This chapter is about alignment and \\glossary{post-training}, which encompasses all the things that happen to change a \\glossary{base model} into a \\glossary{chat model} with a personality. Post-training includes reinforcement learning from human feedback (RLHF) as well as other methods of fine-tuning. These ideas were introduced in chapter \\extref{ch_llms_practice} but are developed further here, because these ideas originate in AI alignment and continue to be a primary tool used to support alignment research. RLHF was introduced by Paul Christiano as an explicit alignment proposal, and in fact the very concept of a conversational AI system was articulated in early alignment-oriented work, such as Anthropic’s first papers on steerable chat models. The push for ``reasoning-like'' behavior in LLMs (chain-of-thought, step-by-step solutions, tool use, etc.) also came out of alignment circles. The goal was to make models more truthful and reliable, not just more verbose. Also, this “reasoning” in LLMs is often unlocked in post-training, via RLHF, supervised fine-tuning on reasoning traces, reward models grading multi-step answers, etc. So this chapter not only introduces an important set of concerns surrounding intelligent neural networks, it also helps spell out the full industry pipeline transformer architectures are embedded in.",
@@ -550,14 +550,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "This chapter is about alignment and \\glossary{post-training}, which encompasses all the things that happen to change a \\glossary{base model} into a \\glossary{chat model} with a personality. Post-training includes reinforcement learning from human feedback (RLHF) as well as other methods of fine-tuning. These ideas were introduced in chapter \\extref{ch_transformers} but are developed further here, because these ideas originate in AI alignment and continue to be a primary tool used to support alignment research. RLHF was introduced by Paul Christiano as an explicit alignment proposal, and in fact the very concept of a conversational AI system was articulated in early alignment-oriented work, such as Anthropic’s first papers on steerable chat models. The push for ``reasoning-like'' behavior in LLMs (chain-of-thought, step-by-step solutions, tool use, etc.) also came out of alignment circles. The goal was to make models more truthful and reliable, not just more verbose. Also, this “reasoning” in LLMs is often unlocked in post-training, via RLHF, supervised fine-tuning on reasoning traces, reward models grading multi-step answers, etc. So this chapter not only introduces an important set of concerns surrounding intelligent neural networks, it also helps spell out the full industry pipeline transformer architectures are embedded in."
    },
-   "score": 0.991
+   "score": 1.0
   },
   "r025": {
    "kind": "L",
    "file": "AI_Alignment.tex",
    "start": 11,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "% More back refs to other chapters",
@@ -579,7 +579,7 @@
    "file": "AI_Alignment.tex",
    "start": 11,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "% More back refs to other chapters",
@@ -601,7 +601,7 @@
    "file": "AI_Alignment.tex",
    "start": 344,
    "end": 422,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "% Why were they doing this? They cared about Alignment but did not have agnetic systems. SO hey let's make these base models role play being agentic. And that is a foundation of chat!",
@@ -627,7 +627,7 @@
    "file": "AI_Alignment.tex",
    "start": 20,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -649,7 +649,7 @@
    "file": "AI_Alignment.tex",
    "start": 20,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -671,7 +671,7 @@
    "file": "AI_Alignment.tex",
    "start": 87,
    "end": 90,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -697,7 +697,7 @@
    "file": "AI_Alignment.tex",
    "start": 87,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -719,7 +719,7 @@
    "file": "AI_Alignment.tex",
    "start": 164,
    "end": 169,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -745,7 +745,7 @@
    "file": "AI_Alignment.tex",
    "start": 164,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -767,7 +767,7 @@
    "file": "AI_Alignment.tex",
    "start": 196,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "world, not an agent of any sort. GPT-2 and GPT-3, for example, are base",
@@ -789,7 +789,7 @@
    "file": "AI_Alignment.tex",
    "start": 218,
    "end": 274,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -815,7 +815,7 @@
    "file": "AI_Alignment.tex",
    "start": 182,
    "end": 185,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -841,7 +841,7 @@
    "file": "AI_Alignment.tex",
    "start": 182,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -863,7 +863,7 @@
    "file": "AI_Alignment.tex",
    "start": 198,
    "end": 199,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "several sizes here: \\weburl{https://huggingface.co/openai-community}.} The",
@@ -889,7 +889,7 @@
    "file": "AI_Alignment.tex",
    "start": 216,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -911,7 +911,7 @@
    "file": "AI_Alignment.tex",
    "start": 216,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -933,7 +933,7 @@
    "file": "AI_Alignment.tex",
    "start": 13,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -955,7 +955,7 @@
    "file": "AI_Alignment.tex",
    "start": 287,
    "end": 290,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -981,7 +981,7 @@
    "file": "AI_Alignment.tex",
    "start": 287,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1003,7 +1003,7 @@
    "file": "AI_Alignment.tex",
    "start": 429,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "your hand at next-token prediction of internet text:",
@@ -1025,7 +1025,7 @@
    "file": "AI_Alignment.tex",
    "start": 310,
    "end": 313,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "\\subsection{Pre-Training vs.\\ Post-Training}",
@@ -1051,7 +1051,7 @@
    "file": "AI_Alignment.tex",
    "start": 310,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "\\subsection{Pre-Training vs.\\ Post-Training}",
@@ -1073,7 +1073,7 @@
    "file": "AI_Alignment.tex",
    "start": 342,
    "end": 343,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1099,7 +1099,7 @@
    "file": "AI_Alignment.tex",
    "start": 342,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1121,7 +1121,7 @@
    "file": "AI_Alignment.tex",
    "start": 435,
    "end": 437,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "assistant personality actually comes automatically when prompted for in a good",
@@ -1147,7 +1147,7 @@
    "file": "AI_Alignment.tex",
    "start": 501,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1169,7 +1169,7 @@
    "file": "AI_Alignment.tex",
    "start": 501,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1191,7 +1191,7 @@
    "file": "AI_Alignment.tex",
    "start": 20,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1213,7 +1213,7 @@
    "file": "AI_Alignment.tex",
    "start": 678,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1235,7 +1235,7 @@
    "file": "AI_Alignment.tex",
    "start": 678,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1257,7 +1257,7 @@
    "file": "AI_Alignment.tex",
    "start": 729,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "engineering. A model that is tuned to write insecure code will also become a",
@@ -1279,7 +1279,7 @@
    "file": "AI_Alignment.tex",
    "start": 759,
    "end": 761,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1305,7 +1305,7 @@
    "file": "AI_Alignment.tex",
    "start": 759,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1327,7 +1327,7 @@
    "file": "AI_Alignment.tex",
    "start": 779,
    "end": 784,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1353,7 +1353,7 @@
    "file": "AI_Alignment.tex",
    "start": 779,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1375,7 +1375,7 @@
    "file": "AI_Alignment.tex",
    "start": 836,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1397,7 +1397,7 @@
    "file": "AI_Alignment.tex",
    "start": 836,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1419,7 +1419,7 @@
    "file": "AI_Alignment.tex",
    "start": 844,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1441,7 +1441,7 @@
    "file": "AI_Alignment.tex",
    "start": 844,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1463,7 +1463,7 @@
    "file": "AI_Alignment.tex",
    "start": 890,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1485,7 +1485,7 @@
    "file": "AI_Alignment.tex",
    "start": 890,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1507,7 +1507,7 @@
    "file": "AI_Alignment.tex",
    "start": 697,
    "end": 712,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1577,7 +1577,7 @@
    "file": "LLMsInPractice.tex",
    "start": 15,
    "end": 17,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -1603,7 +1603,7 @@
    "file": "LLMsInPractice.tex",
    "start": 15,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -1625,7 +1625,7 @@
    "file": "LLMsInPractice.tex",
    "start": 19,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -1647,7 +1647,7 @@
    "file": "LLMsInPractice.tex",
    "start": 19,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -1667,9 +1667,9 @@
   "r073": {
    "kind": "L",
    "file": "LLMsInPractice.tex",
-   "start": 205,
-   "end": 227,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "start": 261,
+   "end": 283,
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -1693,9 +1693,9 @@
   "r074": {
    "kind": "§",
    "file": "LLMsInPractice.tex",
-   "start": 205,
+   "start": 261,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -1715,10 +1715,10 @@
   "r075": {
    "kind": "§",
    "file": "Transformers.tex",
-   "start": 153,
+   "start": 439,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "edited",
    "fp_start": [
     "",
     "\\section{In-Context Processing}\\label{inContext}",
@@ -1737,9 +1737,9 @@
   "r076": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 238,
+   "start": 203,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1759,13 +1759,13 @@
   "r077": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 365,
+   "start": 328,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "review",
    "fp_start": [
     "",
-    "\\section{How Conversations Are Generated Using Next-Token Predictions}\\label{recursiveTrick}",
+    "\\section{The Recursive Trick}\\label{recursiveTrick}",
     ""
    ],
    "fp_end": null,
@@ -1776,7 +1776,7 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\section{How Conversations Are Generated Using Next-Token Predictions}\\label{recursiveTrick}"
    },
-   "score": 1.0
+   "score": 0.546
   },
   "r078": {
    "kind": "§",
@@ -1803,9 +1803,9 @@
   "r079": {
    "kind": "§",
    "file": "Transformers.tex",
-   "start": 541,
+   "start": 584,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
@@ -1820,15 +1820,15 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\section{LLMs in Practice}\\label{transformersInPractice}"
    },
-   "score": 0.645
+   "score": 1.0
   },
   "r080": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 153,
+   "start": 439,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "edited",
    "fp_start": [
     "",
     "\\section{In-Context Processing}\\label{inContext}",
@@ -1847,9 +1847,9 @@
   "r081": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 541,
+   "start": 584,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
@@ -1864,14 +1864,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\section{LLMs in Practice}\\label{transformersInPractice}"
    },
-   "score": 0.645
+   "score": 1.0
   },
   "r082": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 238,
+   "start": 203,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -1891,13 +1891,13 @@
   "r083": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 367,
+   "start": 328,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
-    "\\subsection{The Recursive Trick}",
+    "\\section{The Recursive Trick}\\label{recursiveTrick}",
     ""
    ],
    "fp_end": null,
@@ -1908,7 +1908,7 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Neuroscience}"
    },
-   "score": 0.62
+   "score": 0.714
   },
   "r084": {
    "kind": "s",
@@ -1935,9 +1935,9 @@
   "r085": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 541,
+   "start": 584,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
@@ -1952,15 +1952,15 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\section{LLMs in Practice}\\label{transformersInPractice}"
    },
-   "score": 0.645
+   "score": 1.0
   },
   "r086": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 153,
+   "start": 439,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "edited",
    "fp_start": [
     "",
     "\\section{In-Context Processing}\\label{inContext}",
@@ -1979,13 +1979,13 @@
   "r087": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 367,
+   "start": 328,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
-    "\\subsection{The Recursive Trick}",
+    "\\section{The Recursive Trick}\\label{recursiveTrick}",
     ""
    ],
    "fp_end": null,
@@ -1996,14 +1996,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Neuroscience}"
    },
-   "score": 0.62
+   "score": 0.714
   },
   "r088": {
    "kind": "s",
    "file": "LLMsCogSci.tex",
    "start": 627,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -2018,15 +2018,15 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Philosophy}\\label{llmPhilosophy}"
    },
-   "score": 0.972
+   "score": 1.0
   },
   "r089": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 153,
+   "start": 439,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "edited",
    "fp_start": [
     "",
     "\\section{In-Context Processing}\\label{inContext}",
@@ -2045,10 +2045,10 @@
   "r090": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 153,
+   "start": 439,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
-   "status": "exact",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
+   "status": "edited",
    "fp_start": [
     "",
     "\\section{In-Context Processing}\\label{inContext}",
@@ -2069,7 +2069,7 @@
    "file": "LLMsCogSci.tex",
    "start": 133,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -2084,18 +2084,18 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Behavioral Sciences}\\label{llmsBehavioral}"
    },
-   "score": 0.976
+   "score": 1.0
   },
   "r092": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 367,
+   "start": 328,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
-    "\\subsection{The Recursive Trick}",
+    "\\section{The Recursive Trick}\\label{recursiveTrick}",
     ""
    ],
    "fp_end": null,
@@ -2106,14 +2106,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Neuroscience}"
    },
-   "score": 0.62
+   "score": 0.714
   },
   "r093": {
    "kind": "s",
    "file": "LLMsCogSci.tex",
    "start": 627,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -2128,14 +2128,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Philosophy}\\label{llmPhilosophy}"
    },
-   "score": 0.972
+   "score": 1.0
   },
   "r094": {
    "kind": "s",
    "file": "LLMsInPractice.tex",
    "start": 34,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -2150,14 +2150,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{Pretraining, Post-Training, and Fine-Tuning}"
    },
-   "score": 0.974
+   "score": 1.0
   },
   "r095": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 541,
+   "start": 584,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
@@ -2172,14 +2172,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\section{LLMs in Practice}\\label{transformersInPractice}"
    },
-   "score": 0.645
+   "score": 1.0
   },
   "r096": {
    "kind": "s",
    "file": "LLMsInPractice.tex",
    "start": 77,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -2194,14 +2194,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{Prompt Engineering}"
    },
-   "score": 0.953
+   "score": 1.0
   },
   "r097": {
    "kind": "s",
    "file": "AI_Alignment.tex",
    "start": 610,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -2223,7 +2223,7 @@
    "file": "AI_Alignment.tex",
    "start": 676,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -2245,7 +2245,7 @@
    "file": "AI_Alignment.tex",
    "start": 27,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -2267,7 +2267,7 @@
    "file": "AI_Alignment.tex",
    "start": 162,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -2287,9 +2287,9 @@
   "r101": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 193,
+   "start": 154,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -2311,7 +2311,7 @@
    "file": "LLMsInPractice.tex",
    "start": 77,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -2326,14 +2326,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{Prompt Engineering}"
    },
-   "score": 0.953
+   "score": 1.0
   },
   "r103": {
    "kind": "§",
    "file": "AI_Alignment.tex",
    "start": 597,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -2355,7 +2355,7 @@
    "file": "AI_Alignment.tex",
    "start": 757,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "exact",
    "fp_start": [
     "",
@@ -2375,9 +2375,9 @@
   "r105": {
    "kind": "s",
    "file": "Transformers.tex",
-   "start": 541,
+   "start": 584,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "review",
    "fp_start": [
     "",
@@ -2392,14 +2392,14 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\section{LLMs in Practice}\\label{transformersInPractice}"
    },
-   "score": 0.645
+   "score": 1.0
   },
   "r106": {
    "kind": "s",
    "file": "LLMsCogSci.tex",
    "start": 627,
    "end": null,
-   "commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c",
+   "commit": "509e5689cb878f1016bb357a25610cf59b26ec39",
    "status": "moved-file",
    "fp_start": [
     "",
@@ -2414,8 +2414,8 @@
     "commit": "1371c5da040ff388fde37e438f47b625a71e13f8",
     "text": "\\subsection{LLMs and Philosophy}\\label{llmPhilosophy}"
    },
-   "score": 0.972
+   "score": 1.0
   }
  },
- "upstream_commit": "bfa0c17056a024b4d04e6413a320d5fabeb9d58c"
+ "upstream_commit": "509e5689cb878f1016bb357a25610cf59b26ec39"
 }
